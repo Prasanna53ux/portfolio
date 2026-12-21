@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prasanna Tayade — DFIR &amp; Cybersecurity Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Prasanna Tayade — B.Tech Computer Science student specializing in Cybersecurity, IoT, and Blockchain, seeking a Cyber Forensics Internship."
+    />
+    <meta name="theme-color" content="#0E0E0D" />
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Prasanna Tayade — DFIR &amp; Cybersecurity Portfolio" />
+    <meta
+      property="og:description"
+      content="Digital Forensics &amp; Incident Response (DFIR) and Cybersecurity portfolio showcasing SentinelAPI, AutoDefend, Digital Twin ML, and research publications."
+    />
+    <meta property="og:image" content="/images/project-lattice.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Prasanna Tayade — DFIR &amp; Cybersecurity Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Digital Forensics &amp; Incident Response (DFIR) and Cybersecurity portfolio showcasing SentinelAPI, AutoDefend, Digital Twin ML, and research publications."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before paint; default to dark mode matching reference aesthetic -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#F3F2ED' : '#0E0E0D');
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,125 @@
+/*
+ * Design System Tokens
+ * Inspired by joseadrianbuctuanon.dev (JAB.DEV):
+ * deep obsidian canvas, bone-white typography, crisp 1px crosshair hairlines,
+ * electric acid-lime accent, rounded bento cards, and bold display grotesk type.
+ *
+ * Dark theme is default; light theme remains fully supported via [data-theme="light"].
+ */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #0e0e0d;
+  --bg-elevated: #151513;
+  --bg-subtle: #1c1c19;
+  --bg-card: #161614;
+  --bg-nav: rgba(20, 20, 18, 0.78);
+  --bg-contrast-panel: #d6d4ce;
+  --ink-contrast-panel: #111110;
+  --ink-contrast-muted: #4b4a46;
+
+  /* Typography Ink */
+  --ink: #f3f1ec;
+  --ink-secondary: #b9b7b0;
+  --ink-muted: #84837d;
+  --ink-inverse: #0e0e0d;
+
+  /* Borders & Rules */
+  --border: rgba(243, 241, 236, 0.1);
+  --border-strong: rgba(243, 241, 236, 0.22);
+
+  /* Electric Acid-Lime Accent */
+  --accent: #baff29;
+  --accent-hover: #ccff59;
+  --accent-ink: #0e0e0d;
+  --accent-soft: rgba(186, 255, 41, 0.12);
+  --accent-text: #baff29;
+
+  /* Semantic Status */
+  --status-open: #baff29;
+
+  /* Spotlight / Card Contrast */
+  --spotlight-bg: #171714;
+  --spotlight-ink: #f3f1ec;
+  --spotlight-ink-secondary: #c4c2bb;
+  --spotlight-ink-muted: #8f8e87;
+  --spotlight-border: rgba(243, 241, 236, 0.14);
+  --spotlight-accent: #baff29;
+
+  /* Focus Ring */
+  --focus-ring: #baff29;
+
+  /* Typography Stacks */
+  --font-display: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --text-xl: clamp(1.25rem, 1.12rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.65rem, 1.35rem + 1.2vw, 2.35rem);
+  --text-3xl: clamp(2.15rem, 1.55rem + 2.4vw, 3.85rem);
+  --text-display: clamp(3rem, 1.85rem + 5.2vw, 6.25rem);
+
+  /* Spacing & Layout */
+  --container-max: 1320px;
+  --container-pad: clamp(1.25rem, 4vw, 3.25rem);
+  --section-space: clamp(4.25rem, 7.5vw, 7.5rem);
+  --nav-height: 4.75rem;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 300ms;
+  --duration-slow: 620ms;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f3f2ed;
+  --bg-elevated: #faf9f6;
+  --bg-subtle: #e9e7e0;
+  --bg-card: #ecebe4;
+  --bg-nav: rgba(243, 242, 237, 0.82);
+  --bg-contrast-panel: #151513;
+  --ink-contrast-panel: #f3f1ec;
+  --ink-contrast-muted: #9e9d96;
+
+  --ink: #111110;
+  --ink-secondary: #43423d;
+  --ink-muted: #66645e;
+  --ink-inverse: #f3f2ed;
+
+  --border: rgba(17, 17, 16, 0.12);
+  --border-strong: rgba(17, 17, 16, 0.25);
+
+  --accent: #baff29;
+  --accent-hover: #a8f014;
+  --accent-ink: #0e0e0d;
+  --accent-soft: rgba(122, 166, 0, 0.14);
+  --accent-text: #466900;
+
+  --status-open: #466900;
+
+  --spotlight-bg: #141412;
+  --spotlight-ink: #f3f1ec;
+  --spotlight-ink-secondary: #c8c6bf;
+  --spotlight-ink-muted: #94938c;
+  --spotlight-border: rgba(243, 241, 236, 0.14);
+  --spotlight-accent: #baff29;
+
+  --focus-ring: #466900;
+}
